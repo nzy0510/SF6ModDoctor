@@ -1,0 +1,70 @@
+{
+  "build": "26450656",
+  "rules": {
+    "natives/stm/product/charparam/esf/esf013/esf013v00.scn.20": {
+      "before": "95d4de04707cdae11cba246d29e5914c59fe9628c9714a9703abc29577c23446",
+      "after": "b1403e374c024f3cc9d108fde380031e20bc1fbf6713c36ef9f3bbe9d44ff1e0",
+      "transitions": [
+        [
+          1065562085,
+          2302582760,
+          3432602031
+        ],
+        [
+          3289635244,
+          3401477615,
+          1595136681
+        ]
+      ]
+    },
+    "natives/stm/product/charparam/esf/esf013/prefab/esf013v00.pfb.17": {
+      "before": "a22913417ed080bd84ffe915efb9dfd7a4683ded6360a40f6ede930c953c9ff0",
+      "after": "0099af95385b4751a08affd1c7080d41c2f287aa1ea0816a498a5e1130f75a25",
+      "transitions": [
+        [
+          2069762753,
+          2027613368,
+          3195427405
+        ]
+      ]
+    },
+    "natives/stm/product/charparam/esf/esf011/esf011v01.scn.20": {
+      "before": "bd693f05697da972d533029d192b5430db452b68671e5ca62e9434756da60923",
+      "after": "83c60063a290ad98f809344171559332910eed040ef71a36c2f79d5c8aabc6bb",
+      "transitions": [
+        [
+          1065562085,
+          2302582760,
+          3432602031
+        ],
+        [
+          3289635244,
+          3401477615,
+          1595136681
+        ]
+      ]
+    },
+    "natives/stm/product/charparam/esf/esf002/esf002v01.scn.20": {
+      "before": "46efdde7bf5ab86cbc2a6305dc2ff87282bdfb89f70675f7d97f3cb16cf4ac78",
+      "after": "d50a1b0490075eb1872284739870d0ca36d9a0daa5f64744c30918d44ea8cd7f",
+      "transitions": [
+        [
+          1065562085,
+          2302582760,
+          3432602031
+        ]
+      ]
+    },
+    "natives/stm/product/charparam/esf/esf006/esf006v00.scn.20": {
+      "before": "319d5f7e20282446f250a1493fb4a10a0889d21d2888f2d5b9bc95ee29018b50",
+      "after": "4d4000a23342729f607cf4c6c7a9ce38c30d40c0cbf11b325169b56150eab320",
+      "transitions": [
+        [
+          1065562085,
+          2302582760,
+          3432602031
+        ]
+      ]
+    }
+  }
+}
